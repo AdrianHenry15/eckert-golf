@@ -23,7 +23,11 @@ export async function saveCoffeeShopLead(lead: WebsiteLead): Promise<void> {
     const apiKey = process.env.COFFEESHOP_LEAD_API_KEY?.trim();
 
     if (!baseUrl || !apiKey || !/^crm_lead_[0-9a-f]{64}$/.test(apiKey)) {
-        console.error("CoffeeShop inquiry connection is not configured.");
+        console.error("CoffeeShop inquiry configuration check failed.", {
+            hasUrl: Boolean(baseUrl),
+            hasKey: Boolean(apiKey),
+            keyFormatValid: /^crm_lead_[0-9a-f]{64}$/.test(apiKey ?? ""),
+        });
         throw new CoffeeShopLeadError("Inquiry submission is temporarily unavailable.", 503);
     }
 
@@ -91,12 +95,7 @@ export async function saveCoffeeShopLead(lead: WebsiteLead): Promise<void> {
 
     const result: unknown = await response.json().catch(() => null);
 
-    if (
-        result === null ||
-        typeof result !== "object" ||
-        !("success" in result) ||
-        result.success !== true
-    ) {
+    if (result === null || typeof result !== "object" || !("success" in result) || result.success !== true) {
         throw new CoffeeShopLeadError("Your request could not be confirmed. Please try again.", 503);
     }
 }
