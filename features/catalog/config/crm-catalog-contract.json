@@ -1,0 +1,936 @@
+{
+  "version": 1,
+  "templates": {
+    "standard": {
+      "brand": {
+        "path": "brand",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "main_category": {
+        "path": "mainCategory",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "tags": {
+        "path": "tags",
+        "encodings": [
+          "json"
+        ]
+      },
+      "manual": {
+        "path": "manual",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "product_sheet": {
+        "path": "productSheet",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_model": {
+        "path": "spec.model",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_code": {
+        "path": "spec.code",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_operating_width": {
+        "path": "spec.operating_width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_depth": {
+        "path": "spec.depth",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_power_source_output": {
+        "path": "spec.power_source_output",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_action": {
+        "path": "spec.action",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_dimensions_width": {
+        "path": "spec.dimensions.width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_engine_engine": {
+        "path": "spec.engine.engine",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_engine_tractor_power_requirement": {
+        "path": "spec.engine.tractor_power_requirement",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_inclusions": {
+        "path": "spec.inclusions",
+        "encodings": [
+          "json",
+          "scalar"
+        ]
+      },
+      "spec_dimensions_length": {
+        "path": "spec.dimensions.length",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_dimensions_height": {
+        "path": "spec.dimensions.height",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_cutting_width": {
+        "path": "spec.cutting.cutting_width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_height_of_cut": {
+        "path": "spec.cutting.height_of_cut",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_cutter_performance": {
+        "path": "spec.cutting.cutter_performance",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_cylinder": {
+        "path": "spec.cutting.cylinder",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_weight": {
+        "path": "spec.weight",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_engine_engine_petrol": {
+        "path": "spec.engine.engine_petrol",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_drive_system": {
+        "path": "spec.drive_system",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_final_drive": {
+        "path": "spec.final_drive",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_dimensions_alt_length": {
+        "path": "spec.dimensions.altLength",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_alt_weight": {
+        "path": "spec.altWeight",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "manufacturer_url": {
+        "path": "manufacturerUrl",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_brushes_oscillating_brush": {
+        "path": "spec.brushes.oscillating_brush",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_brushes_rear_brush": {
+        "path": "spec.brushes.rear_brush",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_working_width": {
+        "path": "spec.cutting.working_width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_brushes_brushes": {
+        "path": "spec.brushes.brushes",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_brushes_number_of_brushes": {
+        "path": "spec.brushes.number_of_brushes",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_recommended_tractor": {
+        "path": "spec.recommended_tractor",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_minimum_tractor_requirement": {
+        "path": "spec.minimum_tractor_requirement",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_engine_power_unit_requirement": {
+        "path": "spec.engine.power_unit_requirement",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_dimensions_tire_size": {
+        "path": "spec.dimensions.tire_size",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_cutting_working_depth": {
+        "path": "spec.cutting.working_depth",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_exclusions": {
+        "path": "spec.exclusions",
+        "encodings": [
+          "scalar"
+        ]
+      }
+    },
+    "goals": {
+      "brand": {
+        "path": "brand",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "main_category": {
+        "path": "mainCategory",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "tags": {
+        "path": "tags",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_specifications": {
+        "path": "spec.specifications",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_sizes": {
+        "path": "spec.sizes",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_features": {
+        "path": "spec.features",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_included": {
+        "path": "spec.included",
+        "encodings": [
+          "json"
+        ]
+      }
+    },
+    "line_marker_paint": {
+      "brand": {
+        "path": "brand",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "main_category": {
+        "path": "mainCategory",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "tags": {
+        "path": "tags",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_grass": {
+        "path": "spec.grass",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_compatibility": {
+        "path": "spec.compatibility",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_concentrate": {
+        "path": "spec.concentrate",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_size": {
+        "path": "spec.size",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_coverage": {
+        "path": "spec.coverage",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_colors": {
+        "path": "spec.colors",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_ready_to_use": {
+        "path": "spec.ready_to_use",
+        "encodings": [
+          "scalar"
+        ]
+      }
+    },
+    "line_marker_accessory": {
+      "brand": {
+        "path": "brand",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "main_category": {
+        "path": "mainCategory",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "tags": {
+        "path": "tags",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_length": {
+        "path": "spec.length",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_width": {
+        "path": "spec.width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_weight": {
+        "path": "spec.weight",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_package_item": {
+        "path": "spec.package_item",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_height": {
+        "path": "spec.height",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_size": {
+        "path": "spec.size",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_colors": {
+        "path": "spec.colors",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_capacity": {
+        "path": "spec.capacity",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_compatability": {
+        "path": "spec.compatability",
+        "encodings": [
+          "scalar"
+        ]
+      }
+    },
+    "line_marker_machine": {
+      "brand": {
+        "path": "brand",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "main_category": {
+        "path": "mainCategory",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "tags": {
+        "path": "tags",
+        "encodings": [
+          "json"
+        ]
+      },
+      "spec_spray_marker": {
+        "path": "spec.spray_marker",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_battery": {
+        "path": "spec.battery",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_hybrid_wheel": {
+        "path": "spec.hybrid_wheel",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_capacity": {
+        "path": "spec.capacity",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_line_width": {
+        "path": "spec.line_width",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_usage": {
+        "path": "spec.usage",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_made_in_britain": {
+        "path": "spec.made_in_britain",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_weight": {
+        "path": "spec.weight",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_filtration_system": {
+        "path": "spec.filtration_system",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_chassis": {
+        "path": "spec.chassis",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_puncture_proof": {
+        "path": "spec.puncture_proof",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_transfer_wheel": {
+        "path": "spec.transfer_wheel",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_low_maintenance": {
+        "path": "spec.low_maintenance",
+        "encodings": [
+          "scalar"
+        ]
+      },
+      "spec_no_rust": {
+        "path": "spec.no_rust",
+        "encodings": [
+          "scalar"
+        ]
+      }
+    }
+  },
+  "products": {
+    "sisis-rotorake-600hdx": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "scar-1": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "gst-4": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "gst-5": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "mower-1": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "mower-2": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "mower-3": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "dennis-es34r": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "dennis-pro34r": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "dennis-g860": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-1": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-2": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-3": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-4": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-5": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-6": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-7": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-8": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-9": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-10": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "syn-11": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "db-1": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "db-2": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "db-3": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "db-4": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "db-5": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "buffalo-turbine-cyclone-kb7": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "aer-1": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "aer-2": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "sisis-supaturfman": {
+      "templateKey": "standard",
+      "specificationType": "standard"
+    },
+    "sgp-1": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-2": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-3": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-4": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-5": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-6": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-7": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-8": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-9": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-10": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-11": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-12": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-13": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-14": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-15": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-16": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-17": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-18": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-19": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-20": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-21": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-22": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-23": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-24": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-25": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-26": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-27": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-28": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-29": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-30": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-31": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-32": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-33": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-34": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-35": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-36": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-37": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "sgp-38": {
+      "templateKey": "goals",
+      "specificationType": "goals"
+    },
+    "lmpc-1": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmpc-2": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmpc-3": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmpc-4": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmprtu-1": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmprtu-2": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmprtu-3": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmprtu-4": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmpag-1": {
+      "templateKey": "line_marker_paint",
+      "specificationType": "line_marker_paint"
+    },
+    "lmfa-1": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-2": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-3": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-4": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-5": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-6": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-7": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-8": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-9": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-10": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-11": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-12": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-13": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmfa-14": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmma-1": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmma-2": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmma-3": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmma-4": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmma-5": {
+      "templateKey": "line_marker_accessory",
+      "specificationType": "line_marker_accessory"
+    },
+    "lmm-1": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    },
+    "lmm-2": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    },
+    "lmm-3": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    },
+    "lmm-4": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    },
+    "lmm-5": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    },
+    "lmm-6": {
+      "templateKey": "line_marker_machine",
+      "specificationType": "line_marker_machine"
+    }
+  }
+}

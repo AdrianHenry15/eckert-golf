@@ -22,27 +22,11 @@ export default function ProductCard({
     const primaryImage = product.images?.[0];
 
     return (
-        <article
-            className="
-        flex h-full flex-col overflow-hidden
-        rounded-card border border-border
-        bg-card text-card-foreground
-        shadow-card
-        transition-shadow duration-200
-        hover:shadow-card-hover
-      "
-        >
+        <article className="rounded-card hover:shadow-card-hover flex h-full flex-col overflow-hidden border border-border bg-card text-card-foreground shadow-card transition-shadow duration-200">
             <Link
                 href={`/products/${product.id}`}
                 prefetch={false}
-                className="
-          group flex grow flex-col
-          focus-visible:outline-none
-          focus-visible:ring-2
-          focus-visible:ring-ring
-          focus-visible:ring-offset-2
-          focus-visible:ring-offset-background
-        "
+                className="group flex grow flex-col focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-none"
                 aria-label={`View ${product.name}`}
             >
                 {primaryImage && (
@@ -52,11 +36,7 @@ export default function ProductCard({
                             height={1000}
                             src={primaryImage}
                             alt={product.name}
-                            className="
-                h-48 w-full object-cover
-                transition-transform duration-300
-                group-hover:scale-[1.03]
-              "
+                            className="h-48 w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                             sizes={imageSizes}
                         />
                     </div>
@@ -69,6 +49,10 @@ export default function ProductCard({
 
                     <div className="mt-auto">
                         <Image
+                            unoptimized={
+                                typeof primaryImage === "string" &&
+                                primaryImage.includes("/storage/v1/object/sign/catalog-images/")
+                            }
                             width={product.brand === "dennis" || product.brand === "eastman" ? 100 : 60}
                             height={32}
                             className={product.brand === "dennis" ? "h-8 w-auto" : "h-6 w-auto"}
@@ -82,18 +66,7 @@ export default function ProductCard({
             <Link
                 href={{ pathname: "/contact", query: { product: product.id } }}
                 prefetch={false}
-                className="
-          flex items-center justify-center
-          bg-primary px-4 py-2
-          text-sm font-medium text-primary-foreground
-          transition-colors duration-200
-          hover:bg-primary/90
-          focus-visible:outline-none
-          focus-visible:ring-2
-          focus-visible:ring-ring
-          focus-visible:ring-offset-2
-          focus-visible:ring-offset-background
-        "
+                className="flex items-center justify-center bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors duration-200 hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-none"
             >
                 Request a Quote
             </Link>

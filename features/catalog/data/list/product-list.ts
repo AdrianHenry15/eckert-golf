@@ -38,7 +38,7 @@ const productCollections = [
 ];
 
 // Includes unfinished records for future editing and migration.
-const productRecords = productCollections.flat();
+export const productRecords = productCollections.flat();
 
 validateLocalCatalog(productRecords);
 validateBrandConfiguration(productRecords);

@@ -27,7 +27,14 @@ export function ImageScroller({ images, alt }: ImageScrollerProps) {
         <div className="flex w-full max-w-xl flex-col items-center gap-3">
             {/* IMAGE CONTAINER */}
             <div className="relative h-96 w-full overflow-hidden rounded-lg border border-border bg-card shadow-lg">
-                <Image src={image ? image : ""} alt={alt} fill className="object-contain" priority={index === 0} />
+                <Image
+                    unoptimized={typeof image === "string" && image.includes("/storage/v1/object/sign/catalog-images/")}
+                    src={image ? image : ""}
+                    alt={alt}
+                    fill
+                    className="object-contain"
+                    priority={index === 0}
+                />
 
                 {hasMultiple && (
                     <>
