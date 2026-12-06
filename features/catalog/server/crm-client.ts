@@ -13,6 +13,11 @@ const imageSchema = z.object({
     url: z.string().url(),
 });
 
+const templateSchema = z.object({
+    id: z.string().uuid(),
+    name: z.string(),
+});
+
 const summarySchema = z.object({
     id: z.string(),
     name: z.string(),
@@ -21,6 +26,7 @@ const summarySchema = z.object({
     kind: z.enum(["product", "service"]),
     attributes: attributesSchema,
     image: imageSchema.nullable(),
+    template: templateSchema,
 });
 
 const sectionSchema = z.discriminatedUnion("kind", [
@@ -51,6 +57,7 @@ const detailSchema = z.object({
         attributes: attributesSchema,
         sections: z.array(sectionSchema),
         images: z.array(imageSchema),
+        template: templateSchema,
     }),
 });
 
@@ -104,28 +111,15 @@ function getConfiguration() {
 async function requestCatalog(pathname: string): Promise<Response> {
     const { baseUrl, key } = getConfiguration();
 
-    try {
-        return await fetch(new URL(pathname, baseUrl), {
-            headers: {
-                Authorization: `Bearer ${key}`,
-                Accept: "application/json",
-            },
-            cache: "no-store",
-            redirect: "error",
-            signal: AbortSignal.timeout(15_000),
-        });
-    } catch (error) {
-        const cause = error instanceof Error ? error.cause : undefined;
-
-        console.error("CRM catalog connection failed.", {
-            origin: baseUrl.origin,
-            error: error instanceof Error ? error.message : "Unknown error",
-            cause: cause instanceof Error ? cause.message : undefined,
-            code: cause !== null && typeof cause === "object" && "code" in cause ? cause.code : undefined,
-        });
-
-        throw new Error("Unable to reach the CRM catalog.");
-    }
+    return fetch(new URL(pathname, baseUrl), {
+        headers: {
+            Authorization: `Bearer ${key}`,
+            Accept: "application/json",
+        },
+        cache: "no-store",
+        redirect: "error",
+        signal: AbortSignal.timeout(15_000),
+    });
 }
 
 async function readResponse<T>(response: Response, schema: z.ZodType<T>): Promise<T> {

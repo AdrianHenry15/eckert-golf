@@ -3,6 +3,12 @@ import { NextResponse } from "next/server";
 import { getCatalogProducts } from "@/features/catalog/server/catalog";
 import { SearchProduct } from "@/features/catalog/components/types/search-product";
 
+export const dynamic = "force-dynamic";
+
+const headers = {
+    "Cache-Control": "private, no-store",
+};
+
 export async function GET() {
     const products = await getCatalogProducts();
 
@@ -18,5 +24,5 @@ export async function GET() {
         };
     });
 
-    return NextResponse.json(searchIndex);
+    return NextResponse.json(searchIndex, { headers });
 }

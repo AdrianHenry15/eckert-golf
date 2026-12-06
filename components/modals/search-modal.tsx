@@ -33,11 +33,19 @@ export default function SearchModal({ placeholder = "Search products..." }: { pl
 
     useEffect(() => {
         const controller = new AbortController();
+        const refreshAfter = 4 * 60 * 1000;
+
+        let loading = false;
+        let loadedAt = 0;
 
         async function loadProducts() {
+            if (loading || controller.signal.aborted) return;
+
+            loading = true;
+
             try {
                 const response = await fetch("/api/products/search-index", {
-                    signal: controller.signal,
+                    signal: AbortSignal.any([controller.signal, AbortSignal.timeout(15_000)]),
                     cache: "no-store",
                 });
 
@@ -48,19 +56,39 @@ export default function SearchModal({ placeholder = "Search products..." }: { pl
                 const data: SearchProduct[] = await response.json();
 
                 if (!controller.signal.aborted) {
+                    loadedAt = Date.now();
                     setProducts(data);
                     setLoadState("ready");
                 }
             } catch {
                 if (!controller.signal.aborted) {
+                    setProducts([]);
                     setLoadState("error");
                 }
+            } finally {
+                loading = false;
+            }
+        }
+
+        function refreshIfNeeded() {
+            if (document.visibilityState === "visible" && Date.now() - loadedAt >= refreshAfter) {
+                void loadProducts();
             }
         }
 
         void loadProducts();
 
-        return () => controller.abort();
+        const interval = window.setInterval(refreshIfNeeded, 30_000);
+
+        document.addEventListener("visibilitychange", refreshIfNeeded);
+        window.addEventListener("focus", refreshIfNeeded);
+
+        return () => {
+            controller.abort();
+            window.clearInterval(interval);
+            document.removeEventListener("visibilitychange", refreshIfNeeded);
+            window.removeEventListener("focus", refreshIfNeeded);
+        };
     }, [retryCount]);
 
     const fuse = useMemo(() => {
@@ -227,7 +255,14 @@ export default function SearchModal({ placeholder = "Search products..." }: { pl
                         >
                             <div className="relative size-12 shrink-0 overflow-hidden rounded-lg border border-border bg-card">
                                 {product.image ? (
-                                    <Image src={product.image} alt="" fill sizes="48px" className="object-contain" />
+                                    <Image
+                                        src={product.image}
+                                        alt=""
+                                        fill
+                                        sizes="48px"
+                                        unoptimized={product.image.includes("/storage/v1/object/sign/catalog-images/")}
+                                        className="object-contain"
+                                    />
                                 ) : (
                                     <span className="flex h-full items-center justify-center text-xs text-muted-foreground">
                                         No image

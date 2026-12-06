@@ -1,6 +1,12 @@
 import { NextResponse } from "next/server";
 import { getCatalogProducts, type CatalogFilters } from "@/features/catalog/server/catalog";
 
+export const dynamic = "force-dynamic";
+
+const headers = {
+    "Cache-Control": "private, no-store",
+};
+
 export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
 
@@ -16,5 +22,5 @@ export async function GET(request: Request) {
 
     const products = await getCatalogProducts(filters);
 
-    return NextResponse.json(products);
+    return NextResponse.json(products, { headers });
 }

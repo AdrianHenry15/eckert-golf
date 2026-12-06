@@ -6,6 +6,7 @@ import type { Tag } from "@/lib/types/categories";
 import type { ProductType } from "@/features/catalog/types/product";
 import generatedContract from "@/features/catalog/config/crm-catalog-contract.json";
 import type { CrmCatalogProduct, CrmCatalogSummary } from "@/features/catalog/server/crm-client";
+import { Clients } from "@/lib/types/clients";
 
 type Mapping = {
     path: string;
@@ -24,6 +25,35 @@ type Contract = {
 };
 
 const contract: Contract = generatedContract;
+
+const templateBindings: Record<
+    string,
+    {
+        templateKey: string;
+        specificationType: string;
+    }
+> = {
+    "fba6e125-b2bc-45c7-a431-923afca8560d": {
+        templateKey: "standard",
+        specificationType: "standard",
+    },
+    "524f8136-cf1b-4fa5-aca8-d1dd1a7813b6": {
+        templateKey: "goals",
+        specificationType: "goals",
+    },
+    "23424834-8e46-4e1f-9653-98566ba79921": {
+        templateKey: "line_marker_accessory",
+        specificationType: "line_marker_accessory",
+    },
+    "65daacaa-25bd-47d7-aa8f-fb9d58b7dac2": {
+        templateKey: "line_marker_machine",
+        specificationType: "line_marker_machine",
+    },
+    "8c9377fb-a232-491d-98ec-59dec4ffbb72": {
+        templateKey: "line_marker_paint",
+        specificationType: "line_marker_paint",
+    },
+};
 
 const validTags = new Set(
     `brush rake spreader goal implement_frame sweeper top_dresser
@@ -57,6 +87,7 @@ const metadataSchema = z.object({
     verifiedAt: z.string().optional(),
     popular: z.boolean().optional(),
     quality: z.enum(["1", "2", "3", "4", "5"]).optional(),
+    usedBy: z.enum(Clients).optional(),
     video: z.string().optional(),
 });
 
@@ -215,10 +246,10 @@ function setPath(target: Record<string, unknown>, path: string, value: unknown) 
 }
 
 function restoreAttributes(item: CrmCatalogSummary | CrmCatalogProduct) {
-    const productContract = contract.products[item.slug];
+    const productContract = templateBindings[item.template.id];
 
     if (!productContract) {
-        throw new Error(`Missing website mapping for ${item.slug}.`);
+        throw new Error(`${item.slug}: this catalog template has no website mapping.`);
     }
 
     const mappings = contract.templates[productContract.templateKey];
@@ -322,6 +353,7 @@ function mapBase(item: CrmCatalogSummary | CrmCatalogProduct): ProductType {
     if (data.quality !== undefined) product.details.quality = data.quality;
     if (data.video !== undefined) product.details.video = data.video;
 
+    if (data.usedBy !== undefined) product.usedBy = data.usedBy;
     return product;
 }
 

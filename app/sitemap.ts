@@ -3,6 +3,8 @@ import { getCatalogProducts } from "@/features/catalog/server/catalog";
 import { brands } from "@/features/catalog/config/brands";
 import { SITE_ORIGIN } from "@/lib/site";
 
+export const dynamic = "force-dynamic";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const pages = [
         "/",
