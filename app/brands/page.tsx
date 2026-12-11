@@ -41,7 +41,7 @@ export default function BrandsPage() {
                                             src={hero?.src ?? DefaultHero}
                                             alt={hero?.alt ?? `${brand.name} equipment`}
                                             fill
-                                            sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                                            sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 36px), (max-width: 1279px) calc((100vw - 96px) / 3), 395px"
                                             className="object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-reduce:transition-none"
                                             style={{
                                                 objectPosition: hero?.position ?? "center",

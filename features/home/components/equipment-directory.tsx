@@ -79,7 +79,7 @@ export default function EquipmentDirectory() {
                                         src={image}
                                         alt=""
                                         fill
-                                        sizes="(max-width: 639px) 100vw, (max-width: 1279px) 33vw, 400px"
+                                        sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc((100vw - 80px) / 3), (max-width: 1279px) calc((100vw - 128px) / 3), 384px"
                                         className="object-contain p-4"
                                     />
                                 </div>

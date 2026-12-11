@@ -62,7 +62,11 @@ export default async function ProductList({ searchParams }: { searchParams: Cata
             {visibleProducts.length ? (
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
                     {visibleProducts.map((product) => (
-                        <ProductCard key={product.id} product={product} />
+                        <ProductCard
+                            key={product.id}
+                            product={product}
+                            imageSizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 44px), (max-width: 1279px) calc(50vw - 188px), (max-width: 1535px) calc((100vw - 400px) / 3), 379px"
+                        />
                     ))}
                 </div>
             ) : (

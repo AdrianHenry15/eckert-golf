@@ -12,7 +12,7 @@ const MAX_DESCRIPTION_LENGTH = 100;
 
 export default function ProductCard({
     product,
-    imageSizes = "(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 33vw",
+    imageSizes = "(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 36px), (max-width: 1279px) calc((100vw - 96px) / 3), 395px",
 }: ProductCardProps) {
     const truncatedDescription =
         product.description.length > MAX_DESCRIPTION_LENGTH
@@ -20,6 +20,8 @@ export default function ProductCard({
             : product.description;
 
     const primaryImage = product.images?.[0];
+    const brandLogo = getProductBrandImage(product.brand);
+    const logoHeight = product.brand === "dennis" ? 32 : 24;
 
     return (
         <article className="rounded-card hover:shadow-card-hover flex h-full flex-col overflow-hidden border border-border bg-card text-card-foreground shadow-card transition-shadow duration-200">
@@ -49,15 +51,11 @@ export default function ProductCard({
 
                     <div className="mt-auto">
                         <Image
-                            unoptimized={
-                                typeof primaryImage === "string" &&
-                                primaryImage.includes("/storage/v1/object/sign/catalog-images/")
-                            }
-                            width={product.brand === "dennis" || product.brand === "eastman" ? 100 : 60}
-                            height={32}
+                            width={Math.round((logoHeight * brandLogo.width) / brandLogo.height)}
+                            height={logoHeight}
                             className={product.brand === "dennis" ? "h-8 w-auto" : "h-6 w-auto"}
                             alt={product.brand}
-                            src={getProductBrandImage(product.brand)}
+                            src={brandLogo}
                         />
                     </div>
                 </div>

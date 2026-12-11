@@ -41,7 +41,11 @@ export default function EventsGrid({ events, variant }: EventsGridProps) {
                             src={event.image}
                             alt={event.title}
                             fill
-                            sizes={isUpcoming ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 100vw, 33vw"}
+                            sizes={
+                                isUpcoming
+                                    ? "(max-width: 1023px) calc(100vw - 48px), (max-width: 1327px) calc(50vw - 40px), 624px"
+                                    : "(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 36px), (max-width: 1327px) calc((100vw - 96px) / 3), 411px"
+                            }
                             className={
                                 isUpcoming
                                     ? "object-cover transition-transform duration-500 group-hover:scale-105"
