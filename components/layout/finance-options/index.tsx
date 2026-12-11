@@ -23,6 +23,7 @@ const FinanceOptions: React.FC = () => {
             >
                 <Image
                     src={backgroundImg}
+                    width={208}
                     alt="Canon Financial Services"
                     className="mx-auto mt-10 h-auto w-52 object-contain"
                 />

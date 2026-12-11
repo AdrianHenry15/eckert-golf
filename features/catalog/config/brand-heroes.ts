@@ -1,4 +1,5 @@
-import { StaticImageData } from "next/image";
+import type { StaticImageData } from "next/image";
+import BuffaloHero from "@/public/splash/buffalo-turbine-splash.jpg";
 
 export type BrandHero = {
     src: StaticImageData | string;
@@ -23,7 +24,7 @@ export const brandHeroes: Record<string, BrandHero> = {
         position: "center",
     },
     "buffalo-turbine": {
-        src: "/splash/buffalo-turbine-splash.jpg",
+        src: BuffaloHero,
         alt: "Buffalo Turbine debris blowing equipment",
         position: "center",
     },

@@ -82,7 +82,13 @@ export default function Navbar() {
 
                 <div className="flex justify-center">
                     <Link href="/" aria-label="Home">
-                        <Image src={Logo} alt="Eckert Golf" className="w-44 object-contain" priority />
+                        <Image
+                            src={Logo}
+                            width={256}
+                            alt="Eckert Golf"
+                            className="h-auto w-44 object-contain"
+                            preload
+                        />
                     </Link>
                 </div>
 

@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     creator: "Eckert Golf",
     publisher: "Eckert Golf",
     icons: {
-        icon: "/logos/egs-swoosh.png",
-        shortcut: "/logos/egs-swoosh.png",
-        apple: "/logos/egs-swoosh.png",
+        icon: "/logos/egs-icon-180.png",
+        shortcut: "/logos/egs-icon-180.png",
+        apple: "/logos/egs-icon-180.png",
     },
     openGraph: {
         type: "website",
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
         images: [
             {
                 url: "/logos/egs-swoosh.png",
-                width: 1200,
-                height: 630,
+                width: 1024,
+                height: 1024,
                 alt: "Eckert Golf",
             },
         ],

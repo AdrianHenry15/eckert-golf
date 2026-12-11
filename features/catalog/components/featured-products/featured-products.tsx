@@ -33,7 +33,7 @@ export default async function FeaturedProducts() {
                                 <ProductCard
                                     key={product.id}
                                     product={product}
-                                    imageSizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 310px"
+                                    imageSizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 34px), (max-width: 1327px) calc(25vw - 27px), 305px"
                                 />
                             ))}
                         </div>

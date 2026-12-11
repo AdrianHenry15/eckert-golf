@@ -17,7 +17,11 @@ export default function RelatedProducts({ products }: RelatedProductsProps) {
 
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {products.map((product) => (
-                        <ProductCard key={product.id} product={product} />
+                        <ProductCard
+                            key={product.id}
+                            product={product}
+                            imageSizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 36px), (max-width: 1279px) calc(25vw - 30px), 290px"
+                        />
                     ))}
                 </div>
             </div>

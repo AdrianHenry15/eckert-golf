@@ -34,8 +34,8 @@ export const metadata: Metadata = {
         images: [
             {
                 url: "/logos/egs-swoosh.png",
-                width: 1200,
-                height: 630,
+                width: 1024,
+                height: 1024,
                 alt: "Eckert Golf",
             },
         ],

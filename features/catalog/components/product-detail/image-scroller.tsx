@@ -32,6 +32,7 @@ export function ImageScroller({ images, alt }: ImageScrollerProps) {
                     src={image ? image : ""}
                     alt={alt}
                     fill
+                    sizes="(max-width: 623px) calc(100vw - 48px), 576px"
                     className="object-contain"
                     priority={index === 0}
                 />

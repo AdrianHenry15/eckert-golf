@@ -50,7 +50,8 @@ export default function BrandStrip() {
                                         src={logo.src}
                                         alt={logo.alt}
                                         fill
-                                        sizes="(max-width: 639px) 45vw, 155px"
+                                        // The 64px tile has 24px padding and a 2px border. Contain limits the painted width.
+                                        sizes={`${Math.ceil((38 * logo.src.width) / logo.src.height)}px`}
                                         className="object-contain p-3"
                                     />
                                 </div>
